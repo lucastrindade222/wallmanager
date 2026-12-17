@@ -4,6 +4,14 @@ Gerenciador de wallpapers em vídeo para Linux/Wayland. Ele lê os itens do tipo
 
 Feito com Java 25, Quarkus, Picocli, JLine e GraalVM Native Image.
 
+## Download
+| Arquivo | O que é |
+|---|---|
+| [wall](https://github.com/lucastrindade222/wallmanager/releases/latest/download/wall) | Binário nativo do terminal (Linux x86_64) |
+| [wall-gui.jar](https://github.com/lucastrindade222/wallmanager/releases/latest/download/wall-gui.jar) | Interface gráfica (requer Java 25) |
+| [wall-tray](https://github.com/lucastrindade222/wallmanager/releases/latest/download/wall-tray) | Ícone da bandeja |
+| [SHA256SUMS](https://github.com/lucastrindade222/wallmanager/releases/latest/download/SHA256SUMS) | Checksums |
+
 ## Capturas de tela
 
 ### Terminal
@@ -42,11 +50,11 @@ paru -S mpvpaper
 ```
 
 ## Instalação pelo GitHub Releases
-Troque `USUARIO/REPO` pelo endereço do repositório.
+Os comandos abaixo baixam a versão mais recente.
 
 ```bash
 mkdir -p ~/.local/bin && cd /tmp
-BASE=https://github.com/USUARIO/REPO/releases/latest/download
+BASE=https://github.com/lucastrindade222/wallmanager/releases/latest/download
 curl -fLO $BASE/wall -fLO $BASE/wall-tray -fLO $BASE/wall-gui.jar -fLO $BASE/SHA256SUMS
 sha256sum -c SHA256SUMS
 install -m755 wall wall-tray ~/.local/bin/
