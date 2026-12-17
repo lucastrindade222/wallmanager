@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wall Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">▶</span><h1>Wall Manager</h1></div>
+    <input id="search" type="search" placeholder="Buscar wallpaper…  ( / )">
+    <span id="status" class="badge">Parado</span>
+    <button id="background" title="Fecha a janela e mantém o wallpaper">Segundo plano</button>
+    <button id="stop" class="danger">Parar</button>
+  </header>
+  <p id="count"></p>
+  <main id="grid"></main>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
